@@ -13,4 +13,4 @@ A tiny practice project for learning the GitHub pull request workflow.
 python -m unittest test_mathutils.py
 ```
 
-This project is intentionally simple so it's easy to acheive your first PR.
+This project is intentionally simple so it's easy to achieve your first PR.
